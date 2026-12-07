@@ -1,64 +1,69 @@
-# Hi, I'm Davi! 👋
+# Davi Nascimento
 
-### Aspiring Software Developer | Brazil 🇧🇷
+### Curious mind, creative builder. ✦
 
-I'm a high school student interested in software development, computer science, and technology.
+I'm a high school student from Brazil interested in software development, computer science, and technology.
 
-I enjoy understanding how things work, exploring new concepts, and turning ideas into practical projects.
+I enjoy exploring ideas, understanding how things work, and building projects that turn concepts into practical solutions.
 
-Currently focused on strengthening my programming foundations and exploring backend development, mobile applications, and artificial intelligence.
+**Currently learning, experimenting, and building.**
 
----
+🇧🇷 Sou estudante do ensino médio e tenho interesse em desenvolvimento de software, ciência da computação e tecnologia.
 
-### 🛠️ Technologies & Tools
-
-**Languages**
-- Python
-- JavaScript / TypeScript
-- C
-- SQL
-
-**Frameworks & Tools**
-- Flask
-- React
-- React Native
-- Expo
-- SQLite
-- Git & GitHub
+Gosto de explorar ideias, entender como as coisas funcionam e desenvolver projetos que transformem conceitos em soluções práticas.
 
 ---
 
-### 🚀 Featured Projects
+## ✳️ What I'm interested in
 
-**[Final Project](https://github.com/DaviNascimento2010/finalProject)**
+- Software Development
+- Computer Science & Algorithms
+- Artificial Intelligence & Machine Learning
+- Web and Mobile Applications
+- Design and Technology
 
-A mobile note-taking application built as my CS50x final project.
+## 🛠️ Technologies
+
+| Languages | Frameworks & Tools |
+|:--|:--|
+| Python | Flask |
+| JavaScript | React |
+| TypeScript | React Native |
+| C | Expo |
+| SQL | SQLite |
+| | Git & GitHub |
+
+## 🚀 Selected Projects
+
+### [Final Project](https://github.com/dvnascimento/finalProject)
+A mobile note-taking application developed as my CS50x final project.
 
 `React Native` `TypeScript` `Expo` `SQLite`
 
-**[Pocket Tasks](https://github.com/DaviNascimento2010/pocketTasks)**
-
+### [Pocket Tasks](https://github.com/dvnascimento/pocketTasks)
 A command-line task manager built with Python.
 
 `Python`
 
----
-
-### 🧠 Currently Exploring
+## 🌱 Currently Exploring
 
 - Artificial Intelligence and Machine Learning
 - Data Structures and Algorithms
-- Backend Development and REST APIs
+- Backend Development
 - Software Engineering
 
+## 💭 Beyond Code
+
+Mathematics · Philosophy · Design · Music · Cinema · Art
+
+I believe curiosity is one of the most important tools for learning.
+
 ---
 
-### 📚 Interests Beyond Programming
+## 📬 Find me
 
-Mathematics, philosophy, design, music, and technology.
+[GitHub](https://github.com/dvnascimento)
 
 ---
 
-### 📫 Contact
-
-- GitHub: [@dvnascimento](https://github.com/dvnascimento)
+<sub>Made with curiosity and a little bit of coffee. ☕</sub>
