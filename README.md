@@ -35,11 +35,6 @@ Gosto de explorar ideias, entender como as coisas funcionam e desenvolver projet
 
 ## 🚀 Selected Projects
 
-### [Final Project](https://github.com/dvnascimento/finalProject)
-A mobile note-taking application developed as my CS50x final project.
-
-`React Native` `TypeScript` `Expo` `SQLite`
-
 ### [Pocket Tasks](https://github.com/dvnascimento/pocketTasks)
 A command-line task manager built with Python.
 
