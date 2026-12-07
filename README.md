@@ -1,43 +1,64 @@
 # Hi, I'm Davi! 👋
 
-### Aspiring Software Developer | Computer Science Student
+### Aspiring Software Developer | Brazil 🇧🇷
 
-I'm a Brazilian student passionate about technology, problem-solving, and understanding how things work.
+I'm a high school student interested in software development, computer science, and technology.
 
-Currently focused on learning software development, strengthening my computer science foundations, and building projects that solve real problems.
+I enjoy understanding how things work, exploring new concepts, and turning ideas into practical projects.
 
-### 🧠 Currently Learning
+Currently focused on strengthening my programming foundations and exploring backend development, mobile applications, and artificial intelligence.
 
-- Python and C
-- Backend development with Flask
-- Relational databases and SQL
-- Software architecture and REST APIs
-- Data structures and algorithms
+---
 
 ### 🛠️ Technologies & Tools
 
 **Languages**
 - Python
+- JavaScript / TypeScript
 - C
 - SQL
 
-**Tools & Frameworks**
-- Git & GitHub
+**Frameworks & Tools**
 - Flask
+- React
+- React Native
+- Expo
 - SQLite
+- Git & GitHub
+
+---
 
 ### 🚀 Featured Projects
 
-**Repertório** *(In Development)*
+**[Final Project](https://github.com/DaviNascimento2010/finalProject)**
 
-A collaborative platform designed to organize, share, and contribute educational resources and knowledge.
+A mobile note-taking application built as my CS50x final project.
 
-### 📚 Beyond Coding
+`React Native` `TypeScript` `Expo` `SQLite`
 
-- Interested in Computer Science and Software Engineering.
-- Exploring mathematics, philosophy, design, and technology.
-- Always looking for opportunities to learn and build something meaningful.
+**[Pocket Tasks](https://github.com/DaviNascimento2010/pocketTasks)**
 
-### 📫 Let's Connect
+A command-line task manager built with Python.
 
-[GitHub](https://github.com/)
+`Python`
+
+---
+
+### 🧠 Currently Exploring
+
+- Artificial Intelligence and Machine Learning
+- Data Structures and Algorithms
+- Backend Development and REST APIs
+- Software Engineering
+
+---
+
+### 📚 Interests Beyond Programming
+
+Mathematics, philosophy, design, music, and technology.
+
+---
+
+### 📫 Contact
+
+- GitHub: [@dvnascimento](https://github.com/dvnascimento)
